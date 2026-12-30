@@ -1,0 +1,44 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated project data
+videos/*
+audio/*
+transcripts/*
+chunks/*
+embeddings/*
+chroma_db/
+
+# Keep empty data folders in the repository
+!videos/.gitkeep
+!audio/.gitkeep
+!transcripts/.gitkeep
+!chunks/.gitkeep
+!embeddings/.gitkeep
+
+# Generated files
+*.mp3
+*.mp4
+*.npy
+*.sqlite3
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
