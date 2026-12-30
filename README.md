@@ -266,7 +266,7 @@ The application uses retrieved transcript context to generate answers and is des
 
 ## 🎓 Course Acknowledgement
 
-This project was developed as part of the **The Ultimate Job Ready Data Science Course**, an online course authorized by **CodeWithHarry** and offered through codewithharry.com.
+This project was developed as part of **The Ultimate Job Ready Data Science Course**, an online course authorized by **CodeWithHarry** and offered through codewithharry.com.
 
 The course provided an opportunity to learn and apply practical Data Science and AI concepts through hands-on implementation.
 
