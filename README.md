@@ -33,7 +33,7 @@ The current implementation supports Hindi speech content and translates it into 
 
 ## 🖥️ Application Preview
 
-![Video RAG Assistant](./screenshots/app-screenshot.png)
+![Video RAG Assistant](./screenshorts/app-screenshot.png)
 
 ## 🛠️ Tech Stack
 
