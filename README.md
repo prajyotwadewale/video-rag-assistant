@@ -33,7 +33,7 @@ The current implementation supports Hindi speech content and translates it into 
 
 ## 🖥️ Application Preview
 
-![Video RAG Assistant](screenshots/app-screenshot.png)
+![Video RAG Assistant](./screenshots/app-screenshot.png)
 
 ## 🛠️ Tech Stack
 
@@ -272,7 +272,7 @@ The course provided an opportunity to learn and apply practical Data Science and
 
 ### Course Completion Certificate
 
-![The Ultimate Job Ready Data Science Course Certificate](assets/course-certificate.webp)
+![Course Completion Certificate](./assets/course-certificate.webp)
 
 **Certificate Awarded To:** Prajyot Vishal Wadewale
 
